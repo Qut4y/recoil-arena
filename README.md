@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>A 2D arcade arena game where shooting is the only way to move.</b><br>
-  Coming to Steam · Windows · Mac · Early Access planned for 2027
+  In development for Steam · Windows · Mac
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/Io5VK9pScDA"><b>▶ Watch the 30-second gameplay video</b></a>
+  <a href="https://youtu.be/Z64uXii8OE8"><b>▶ Watch the 60-second gameplay video</b></a>
 </p>
 
 ## The idea
@@ -38,14 +38,15 @@ You can't walk. Every shot pushes you the other way, so aiming and moving are th
 
 Game design at Tek Games, my one-person studio: core rules, difficulty curve, progression, rewards, UI/UX decisions, in-game teaching and playtesting.
 
-I work with an AI coding assistant: Claude Code writes the code and tests under my direction; the design, rules, decisions and playtests are mine.
+I run the design, the balance, the game design document and the playtests on my own.
 
 Built with Unity 6.
 
 ## Status
 
-- Playable test builds for Windows and Mac, played by friends.
-- Next: a bigger visual and content update, the Steam page and a playable demo.
+- Version 0.9: playable builds for Windows and Mac, in playtests with friends.
+- So far: 4 game modes, 9 enemy types, 6 bosses, 22 power cards, English and Turkish, mouse or controller.
+- Next: the Steam page and a playable demo.
 
 ## About me
 
