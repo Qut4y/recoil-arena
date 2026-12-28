@@ -1,59 +1,66 @@
-<p align="center">
-  <img src="images/banner.png" width="820" alt="Recoil Arena: coming to Steam on Windows and Mac">
-</p>
+<p align="center"><img src="images/banner.png" width="820" alt="Recoil Arena: coming to Steam on Windows and Mac"></p>
 
-<p align="center">
-  <b>A 2D arcade arena game where shooting is the only way to move.</b><br>
-  In development for Steam · Windows · Mac
-</p>
+<p align="center"><b>A 2D arena shooter where shooting is the only way to move.</b><br>
+A solo project by Mehmet Kutay Tekoğlu. Coming soon to Steam for Windows and Mac.</p>
 
-<p align="center">
-  <img src="images/gameplay.gif" width="640" alt="Short gameplay clip: an orange ball flies around the arena, pushed by its own shots">
-</p>
+<p align="center"><a href="README.tr.md">Türkçe</a> &nbsp; <a href="docs/design-notes.md">Design notes</a> &nbsp; <a href="docs/versions.md">Versions</a> &nbsp; <a href="https://youtu.be/Z64uXii8OE8">60-second video</a></p>
 
-<p align="center">
-  <a href="https://youtu.be/Z64uXii8OE8"><b>▶ Watch the 60-second gameplay video</b></a>
-</p>
+<p align="center"><img src="images/gameplay.gif" width="720" alt="Gameplay: an orange ball flies around the arena, pushed by its own shots"></p>
 
 ## The idea
 
-You can't walk. Every shot pushes you the other way, so aiming and moving are the same decision. A missed shot is not a mistake: it is a jump. Stay in the air, keep the chain going and survive the next wave.
+You cannot walk. Every shot pushes Rico, the orange ball, the other way. You attack, escape and stay in the air with the same button, so before every shot you have to ask: if I shoot there, where will I go?
 
-## Design highlights
+- **A miss costs nothing.** In this game an empty shot is how you jump, so there is no ammo and no penalty for missing.
+- **The gun has a temper.** Shoot too much and the barrel locks. Kill something just before it locks and you score more.
+- **Stay up, score up.** The longer you fly without resting on a wall, the bigger your multiplier.
 
-- **Recoil is the only movement.** Every shot is an attack and a step at the same time.
-- **No punishment for missing.** Missing is how you move, so the game never takes anything away for a miss. Skill shows in where you fly, not in how little you shoot.
-- **Heat: risk and reward.** Shots fired close to overheating score more. Play it safe, or push your luck.
-- **Waves that teach.** A new enemy arrives alone first, with a short card, before it mixes with the others.
-- **Readable chaos.** Color-blind modes, clear hit feedback and short in-game hints keep a crowded arena fair.
+## The arenas
 
-## How I design
+The arena changes every few waves. Each zone has its own look, sound and life in the background.
 
-1. **Rules first.** Every new feature is checked against a few fixed design rules, such as "no unfair deaths" and "nothing new without teaching it in the game".
-2. **Research.** Before building something new, I study how other games solved the same problem.
-3. **Prototype and playtest.** Friends play test builds on Windows and Mac and answer a short form. I change the design based on what they do, not only on what they say.
-4. **Small steps.** Changes come in small groups, and each group gets its own test round.
+| | |
+|---|---|
+| ![Deep Sea](images/arenas/deep-sea.jpg)<br>Deep Sea | ![Dusk](images/arenas/dusk.jpg)<br>Dusk |
+| ![Ember](images/arenas/ember.jpg)<br>Ember | ![Forest](images/arenas/forest.jpg)<br>Forest |
+| ![Glacier](images/arenas/glacier.jpg)<br>Glacier | ![Desert](images/arenas/desert.jpg)<br>Desert |
 
-## My role
+## What went wrong, and what I changed
 
-Game design at Tek Games, my one-person studio: core rules, difficulty curve, progression, rewards, UI/UX decisions, in-game teaching and playtesting.
+Most of the good decisions in this game came after a bad one. Three of them:
 
-I run the design, the balance, the game design document and the playtests on my own.
+<img src="images/aim-line.jpg" width="560" alt="A dashed aim line from Rico to an enemy with a ring around it">
 
-Built with Unity 6.
+**Players could not tell where the bullet would go.** I drew an arrow that showed where Rico would be pushed. Wrong question. They wanted to see the path of the bullet, so the arrow became an aim line that turns off after wave 5.
+
+<img src="images/clear-path.jpg" width="560" alt="The area around Rico and along his flight path is kept free of new enemies">
+
+**Enemies seemed to appear right next to you.** The game was choosing a place far from the player, but you fly backwards when you shoot and arrive there yourself. Now it also keeps the path you are about to fly clear.
+
+<img src="images/moment-of-death.jpg" width="560" alt="The arena is dark. Only Rico and the enemy that hit him are bright, with its name above">
+
+**I died and did not know why.** Now the arena goes dark for a moment and only Rico and the enemy that hit him stay bright.
+
+The full stories, and three more, are in the [design notes](docs/design-notes.md).
+
+## Working on it
+
+<img src="images/calendar.svg" width="640" alt="Calendar of days with saved changes, August to December 2026">
+
+The project started on 1 August 2026 as a single bouncing ball. Each square is a day, a stronger colour means more saved changes. The work itself is in a private repository until release: every change is saved with what changed and why, and each test version gets its own list of [what is new](docs/versions.md).
 
 ## Status
 
-- Version 0.9: playable builds for Windows and Mac, in playtests with friends.
-- So far: 4 game modes, 9 enemy types, 6 bosses, 22 power cards, English and Turkish, mouse or controller.
-- Next: the Steam page and a playable demo.
+- Version 0.9, in testing. The Steam page is next.
+- Turkish and English, mouse or controller, colour-blind modes.
+- Made with Unity 6, Claude Code and Git.
+
+**Want to try it?** Write to tekgames.destek@gmail.com and tell me if you use Windows or Mac. I will send you the latest test version.
 
 ## About me
 
-**Kutay Tekoğlu**, game designer. Final-year Digital Game Design student at Doğuş University, Istanbul. Open to internships.
+I am **Mehmet Kutay Tekoğlu**, a game designer in Istanbul and a final-year Digital Game Design student at Doğuş University. On this project I do all of the design: rules, balance, enemies, arenas, interface, teaching and playtests. I am looking for a game design internship.
 
 [LinkedIn](https://www.linkedin.com/in/kutaytekoglu/)
 
----
-
-<sub>This repository only presents the project. The game is still in development, so its source code and unreleased content (modes, enemies, balance values) stay private until release.</sub>
+<sub>This repository presents the game. Source code and unreleased content stay private until release.</sub>
