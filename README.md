@@ -5,7 +5,7 @@ A solo project by Mehmet Kutay Tekoğlu. Coming soon to Steam for Windows and Ma
 
 <p align="center"><a href="README.tr.md">Türkçe</a> &nbsp; <a href="docs/design-notes.md">Design notes</a> &nbsp; <a href="docs/versions.md">Versions</a> &nbsp; <a href="https://youtu.be/Z64uXii8OE8">60-second video</a></p>
 
-<p align="center"><img src="images/gameplay.gif" width="720" alt="Gameplay: an orange ball flies around the arena, pushed by its own shots"></p>
+<p align="center"><img src="images/gameplay.webp" width="720" alt="Gameplay: an orange ball flies around the arena, pushed by its own shots"></p>
 
 ## The idea
 

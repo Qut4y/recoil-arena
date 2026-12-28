@@ -5,7 +5,7 @@ Mehmet Kutay Tekoğlu'nun tek kişilik projesi. Yakında Steam'de, Windows ve Ma
 
 <p align="center"><a href="README.md">English</a> &nbsp; <a href="docs/tasarim-notlari.md">Tasarım notları</a> &nbsp; <a href="docs/versions.md">Sürümler (İngilizce)</a> &nbsp; <a href="https://youtu.be/Z64uXii8OE8">60 saniyelik video</a></p>
 
-<p align="center"><img src="images/gameplay.gif" width="720" alt="Oynanış: turuncu top kendi atışlarıyla arenada uçuyor"></p>
+<p align="center"><img src="images/gameplay.webp" width="720" alt="Oynanış: turuncu top kendi atışlarıyla arenada uçuyor"></p>
 
 ## Fikir
 
