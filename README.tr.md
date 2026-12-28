@@ -31,15 +31,15 @@ Bu oyundaki iyi kararların çoğu kötü bir karardan sonra geldi. Nişan çizg
 
 ## Çalışma takvimi
 
-<img src="images/calendar.svg" width="640" alt="Kayıt yapılan günler, Ağustos-Aralık 2026">
+<img src="docs/calendar.svg" width="640" alt="Kayıt yapılan günler, Ağustos-Aralık 2026">
 
 Proje 1 Ağustos 2026'da zıplayan tek bir topla başladı. Her kare bir gün, rengi koyulaştıkça kayıt sayısı artıyor. Oyunun kendisi çıkışa kadar özel bir depoda: her değişiklik neyin neden değiştiğiyle birlikte kaydediliyor.
 
 ## Durum
 
 - Sürüm 0.9, test aşamasında. Sırada Steam sayfası var.
-- Türkçe ve İngilizce, fare ya da kol, renk körlüğü modları.
-- Unity 6, Claude Code ve Git ile yapılıyor.
+- Türkçe ve İngilizce hazır. Diğer diller de yakında.
+- Fare ya da kol, renk körlüğü modları.
 
 **Denemek ister misin?** tekgames.destek@gmail.com adresine yaz, Windows mu Mac mi kullandığını söyle. Son test sürümünü göndereyim.
 
