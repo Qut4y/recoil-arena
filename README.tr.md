@@ -45,8 +45,8 @@ Proje 1 Ağustos 2026'da zıplayan tek bir topla başladı. Her kare bir gün, r
 
 ## Hakkımda
 
-Ben **Mehmet Kutay Tekoğlu**. İstanbul'da oyun tasarımcısıyım, Doğuş Üniversitesi Dijital Oyun Tasarımı son sınıftayım. Bu projede tasarımın tamamı bende: kurallar, denge, düşmanlar, arenalar, arayüz, öğretme ve testler. Oyun tasarımı stajı arıyorum.
+Ben **Mehmet Kutay Tekoğlu**. İstanbul'da oyun tasarımcısıyım, Doğuş Üniversitesi Dijital Oyun Tasarımı son sınıftayım. Bu projede tasarımın tamamı bende: kurallar, denge, düşmanlar, arenalar, arayüz ve testler. Oyun tasarımı stajı arıyorum.
 
 [LinkedIn](https://www.linkedin.com/in/kutaytekoglu/)
 
-<sub>Bu depo oyunu tanıtır. Kaynak kodu ve yayımlanmamış içerik çıkışa kadar gizli.</sub>
+<sub>© 2026 Mehmet Kutay Tekoğlu. Bütün hakları saklıdır. Bu sayfa oyunu tanıtır; oyunun adı, görselleri, sesleri ve metinleri izinsiz kullanılamaz. Kaynak kodu ve yayımlanmamış içerik gizli.</sub>
