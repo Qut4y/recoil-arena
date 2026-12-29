@@ -45,7 +45,7 @@ Proje 1 Ağustos 2026'da zıplayan tek bir topla başladı. Her kare bir gün, r
 
 ## Hakkımda
 
-Ben **Mehmet Kutay Tekoğlu**. İstanbul'da oyun tasarımcısıyım, Doğuş Üniversitesi Dijital Oyun Tasarımı son sınıftayım. Bu projede tasarımın tamamı bende: kurallar, denge, düşmanlar, arenalar, arayüz ve testler. Oyun tasarımı stajı arıyorum.
+Ben **Mehmet Kutay Tekoğlu**. İstanbul'da oyun tasarımcısıyım, Doğuş Üniversitesi Dijital Oyun Tasarımı son sınıftayım. Bu projede tasarımın tamamı bende: kurallar, denge, düşmanlar, arenalar, arayüz ve testler. Bir oyun stüdyosunda staj arıyorum.
 
 [LinkedIn](https://www.linkedin.com/in/kutaytekoglu/)
 

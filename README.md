@@ -59,7 +59,7 @@ The project started on 1 August 2026 as a single bouncing ball. Each square is a
 
 ## About me
 
-I am **Mehmet Kutay Tekoğlu**, a game designer in Istanbul and a final-year Digital Game Design student at Doğuş University. On this project I do all of the design: rules, balance, enemies, arenas, interface and playtests. I am looking for a game design internship.
+I am **Mehmet Kutay Tekoğlu**, a game designer in Istanbul and a final-year Digital Game Design student at Doğuş University. On this project I do all of the design: rules, balance, enemies, arenas, interface and playtests. I am looking for an internship at a game studio.
 
 [LinkedIn](https://www.linkedin.com/in/kutaytekoglu/)
 
