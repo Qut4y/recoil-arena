@@ -47,7 +47,7 @@ The full stories, four more, and the plan of the first five waves are in the [de
 
 <img src="docs/calendar.svg" width="640" alt="Calendar of days with saved changes, August to December 2026">
 
-The project started on 1 August 2026 as a single bouncing ball. Each square is a day, a stronger colour means more saved changes. The work itself is in a private repository until release: every change is saved with what changed and why, and each test version gets its own list of [what is new](docs/versions.md).
+The project started on 1 August 2026 as a single bouncing ball. Each square is a day, a stronger colour means more saved changes. The work itself is in a private repository until release: every change is saved with what changed and why, and each test build gets its own list of [what is new](docs/versions.md).
 
 ## Status
 
@@ -55,7 +55,7 @@ The project started on 1 August 2026 as a single bouncing ball. Each square is a
 - Turkish and English are ready. More languages are coming soon.
 - Mouse or controller, colour-blind modes.
 
-**Want to try it?** Write to tekgames.destek@gmail.com and tell me if you use Windows or Mac. I will send you the latest test version.
+**Want to try it?** Write to tekgames.destek@gmail.com and tell me if you use Windows or Mac. I will send you the latest test build.
 
 ## About me
 

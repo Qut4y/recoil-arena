@@ -11,7 +11,7 @@ They are written in the second section of my design document. If an idea fails o
 | Shooting = moving | No WASD, arrow keys, jump or dash. On a gamepad the sticks only aim. | Can the player change position without shooting? If yes, it is wrong. |
 | Missing costs nothing | No ammo count. A miss does not lower the score, break the combo or add extra heat. | Would the player be harmed if they shot only to move? If yes, it is wrong. |
 | No unfair deaths | No attack from off screen, without warning or without a way out. | Can the player say why they died? |
-| Unwanted behaviour is not pushed away with punishment | Waiting on the floor does no damage; staying in the air gives a multiplier. | Does the rule push the player or pull them? |
+| Unwanted behaviour is not pushed away with punishment | Waiting on the floor does not hurt the player; staying in the air gives a multiplier. | Does the rule push the player or pull them? |
 | Do not show what has not been seen | An enemy, boss or event the player has not met does not appear in menus or text. | Does this screen give away a surprise? |
 | Colour and sound never carry information alone | Every piece of information can also be read from shape, movement or text. | Would someone with the sound off, who cannot see the colours, understand it? |
 
@@ -25,7 +25,7 @@ First I added an arrow that showed where Rico would be pushed. I tried it for a 
 
 I removed the arrow and tried four kinds of aim line side by side. The one I kept stops at the first enemy it meets and puts a ring around it. It fades after wave 5, so nobody learns to depend on it. You can turn it back on in the settings.
 
-In the next test one player wrote that they missed the line after wave 5, but that their hands had got used to it.
+In the next test one player wrote that they missed the line after wave 5, but that their hands had already adapted.
 
 <img src="../images/aim-line.jpg" width="640" alt="The aim line in wave 3.">
 
