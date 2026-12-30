@@ -31,7 +31,7 @@ Most of the good decisions in this game came after a bad one. Three of them:
 
 <img src="images/aim-line.jpg" width="560" alt="A dashed aim line from Rico to an enemy with a ring around it">
 
-**Players could not tell where the bullet would go.** I drew an arrow that showed where Rico would be pushed. Wrong question. They wanted to see the path of the bullet, so the arrow became an aim line that turns off after wave 5.
+**Players could not tell where the bullet would go.** First I added an arrow that showed where Rico would be pushed. It did not work. They wanted to see the path of the bullet, so the arrow became an aim line that fades after wave 5.
 
 <img src="images/clear-path.jpg" width="560" alt="The area around Rico and along his flight path is kept free of new enemies">
 
@@ -41,7 +41,7 @@ Most of the good decisions in this game came after a bad one. Three of them:
 
 **I died and did not know why.** Now the arena goes dark for a moment and only Rico and the enemy that hit him stay bright.
 
-The full stories, and three more, are in the [design notes](docs/design-notes.md).
+The full stories, four more, and the plan of the first five waves are in the [design notes](docs/design-notes.md).
 
 ## Working on it
 
