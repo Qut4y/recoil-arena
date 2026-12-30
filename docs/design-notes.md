@@ -77,7 +77,7 @@ What tired me was the repetition. In crowded waves the repeated sounds now get s
 
 As the game grew, so did the hints. In one of my own test runs I saw that a new player gets far too many messages in the first minutes, some of them in the middle of a fight. So I spread them out over the waves.
 
-My rule now: a wave teaches one new thing at most, and the rest waits for the next wave. Three people have tried the new version, and none of them had trouble.
+My rule now: a wave teaches one new thing at most, and the rest waits for the next wave.
 
 ### "The flow is always the same"
 
@@ -100,4 +100,4 @@ A wave teaches one new thing at most. This is what arrives in the first five wav
 
 ## What I will test next
 
-New players and the first five minutes. Three people have tried the new teaching order so far, and I want to see it with more new players.
+New players and the first five minutes. I changed how much the game teaches at once, and I want to see it with new players.

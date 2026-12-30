@@ -77,7 +77,7 @@ Yoran şey tekrarmış. Artık kalabalık dalgalarda tekrar eden sesler yumuşuy
 
 Oyun büyüdükçe ipuçları da çoğaldı. Kendi test turlarımdan birinde, yeni bir oyuncuya ilk dakikalarda çok fazla bilgi geldiğini gördüm. Bazıları dövüşün ortasında çıkıyordu. Ben de bunları dalgalara dağıttım.
 
-Şimdi kuralım şu: bir dalga en çok bir yeni şey öğretir, gerisi sonraki dalgayı bekler. Yeni hâlini üç kişiye denettirdim, sorun çıkmadı.
+Şimdi kuralım şu: bir dalga en çok bir yeni şey öğretir, gerisi sonraki dalgayı bekler.
 
 ### "Akış hep aynı"
 
@@ -100,4 +100,4 @@ Bir dalga en çok bir yeni şey öğretir. Oyunun ilk beş dalgasında neyin ne 
 
 ## Sırada ne deneyeceğim
 
-Yeni oyuncular ve ilk beş dakika. Yeni öğretme sırasını şimdiye kadar üç kişi denedi; daha çok yeni oyuncuyla görmek istiyorum.
+Yeni oyuncular ve ilk beş dakika. Oyunun aynı anda ne kadar şey öğrettiğini değiştirdim; bunu yeni oyuncularla görmek istiyorum.
