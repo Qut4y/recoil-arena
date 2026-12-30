@@ -77,7 +77,7 @@ What tired me was the repetition. In crowded waves the repeated sounds now get s
 
 As the game grew, so did the hints. In one of my own test runs I saw that a new player gets far too many messages in the first minutes, some of them in the middle of a fight. So I spread them out over the waves.
 
-My rule now: a wave teaches one new thing at most, and the rest waits for the next wave. The rule is in the next test version, and that is when I will try it with new players.
+My rule now: a wave teaches one new thing at most, and the rest waits for the next wave. Three people have tried the new version, and none of them had trouble.
 
 ### "The flow is always the same"
 
@@ -98,8 +98,6 @@ A wave teaches one new thing at most. This is what arrives in the first five wav
 | Wave 4 | Same rules, a new formation: the enemies come from one wall, the one far from Rico. | A wave that teaches nothing should still feel different. From the far wall you can see them coming. |
 | Wave 5 | When the wave ends, the aim line turns off and the game says you are ready. | The line is there for learning. It should not stay. |
 
-This is the game as it is today. It ships with the next test version.
-
 ## What I will test next
 
-New players and the first five minutes. The one-new-thing-per-wave rule ships with the next test version, and I will watch new players play with it.
+New players and the first five minutes. Three people have tried the new teaching order so far, and I want to see it with more new players.

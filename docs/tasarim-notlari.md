@@ -77,7 +77,7 @@ Yoran şey tekrarmış. Artık kalabalık dalgalarda tekrar eden sesler yumuşuy
 
 Oyun büyüdükçe ipuçları da çoğaldı. Kendi test turlarımdan birinde, yeni bir oyuncuya ilk dakikalarda çok fazla bilgi geldiğini gördüm. Bazıları dövüşün ortasında çıkıyordu. Ben de bunları dalgalara dağıttım.
 
-Şimdi kuralım şu: bir dalga en çok bir yeni şey öğretir, gerisi sonraki dalgayı bekler. Bu kural sıradaki test sürümünde, yeni oyuncularla o zaman deneyeceğim.
+Şimdi kuralım şu: bir dalga en çok bir yeni şey öğretir, gerisi sonraki dalgayı bekler. Yeni hâlini üç kişiye denettirdim, sorun çıkmadı.
 
 ### "Akış hep aynı"
 
@@ -98,8 +98,6 @@ Bir dalga en çok bir yeni şey öğretir. Oyunun ilk beş dalgasında neyin ne 
 | 4. dalga | Kurallar aynı, diziliş yeni: düşmanlar tek duvardan, Rico'ya uzak olandan gelir. | Yeni şey öğretmeyen dalga da farklı hissettirmeli. Uzak duvardan gelince onları gelirken görürsün. |
 | 5. dalga | Dalga bitince nişan çizgisi söner, oyun hazır olduğunu söyler. | Çizgi öğrenmek için var, kalıcı olmamalı. |
 
-Oyunun bugünkü hâli. Sıradaki test sürümüyle gelecek.
-
 ## Sırada ne deneyeceğim
 
-Yeni oyuncular ve ilk beş dakika. "Bir dalgada en çok bir yeni şey" kuralı sıradaki test sürümüyle geliyor; yeni oyuncuları onunla oynarken izleyeceğim.
+Yeni oyuncular ve ilk beş dakika. Yeni öğretme sırasını şimdiye kadar üç kişi denedi; daha çok yeni oyuncuyla görmek istiyorum.
